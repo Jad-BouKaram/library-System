@@ -1,0 +1,40 @@
+package com.example.library.Model.enums;
+
+
+    public enum Category {
+        FICTION,
+        NON_FICTION,
+        SCIENCE,
+        SCIENCE_FICTION,
+        FANTASY,
+        MYSTERY,
+        THRILLER,
+        HORROR,
+        ROMANCE,
+        HISTORY,
+        BIOGRAPHY,
+        AUTOBIOGRAPHY,
+        POETRY,
+        DRAMA,
+        PHILOSOPHY,
+        PSYCHOLOGY,
+        SELF_HELP,
+        BUSINESS,
+        ECONOMICS,
+        TECHNOLOGY,
+        COMPUTER_SCIENCE,
+        MATHEMATICS,
+        EDUCATION,
+        RELIGION,
+        POLITICS,
+        TRAVEL,
+        COOKING,
+        ART,
+        MUSIC,
+        HEALTH,
+        CHILDREN,
+        YOUNG_ADULT,
+        COMICS,
+        REFERENCE
+
+}

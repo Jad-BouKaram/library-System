@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/com.example.library.main.iml" filepath="$PROJECT_DIR$/.idea/modules/com.example.library.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/com.example.library.test.iml" filepath="$PROJECT_DIR$/.idea/modules/com.example.library.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/library.iml" filepath="$PROJECT_DIR$/.idea/library.iml" />
+    </modules>
+  </component>
+</project>
